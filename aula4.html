@@ -59,6 +59,19 @@
 
     //7 - utilizando class
     document.querySelector(".comandos").style.fontWeight = "bold";
+
+    //8 - mudando estilo da div
+    //document.getElementsByTagName("div")[0].style.borderRadius = "24px";
+    //document.querySelector("div").style.borderRadius = "24px";
+    //document.querySelector("div").style.backgroundColor = "lightpink";
+    //document.querySelector("div").style.color = "red";
+
+    // criando variavel para melhorar o código - let
+
+    let div = document.querySelector("div").style;
+    div.borderRadius = "24px";
+    div.backgroundColor = "lightpink";
+    div.color = "red";
   </script>
   
 </body>
