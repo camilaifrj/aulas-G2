@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Aula 5 - Javascript</title>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <p>Menu 1</p> <!-- [0] -->
+      <p>Menu 2</p> <!-- [1] -->
+      <p>Menu 3</p> <!-- [2] -->
+    </nav>
+  </header>
+
+  <button> Ocultar div </button>
+  <button> Mostrar div </button>
+
+  <main>
+    <h2 id="titulo">Aula 3 - Javascript DOM</h2>
+    <p class="comandos">getElementById</p> <!-- [3] -->
+    <p class="comandos">getElementsByTagName</p> <!-- [4] -->
+    <p class="comandos">getElementsByClassName</p> <!-- [5] -->
+    <p>Comandos para pegar os elementos.</p> <!-- [6] -->
+  </main>
+
+  <div>
+    <p id="ex1"> <b> 1 </b> - Alterar o texto do "Menu 1" para Item 1.</p> <!-- [7] -->
+    <p id="ex2"> <b> 2 </b> - Alterar o texto do "Menu 2" para Item 2 atraves da Tag.</p> <!-- [8] -->
+    <p id="ex3"> <b> 3 </b> - Inserir parenteses () nos comandos da classe "comandos".</p> <!-- [9] -->
+    <p id="ex4"> <b> 4 </b> - Alterar a cor do id "ex1", do segundo item da classe "comandos" para verde.</p> <!-- [10] -->
+    <p id="ex5"> <b> 5 </b> - Colocar uma borda na div com o "querySelector". </p> <!-- [11] -->
+    <p id="ex6"> <b> 6 </b> - Alterar o tamanho do texto do primeiro exercicio utilizando "querySelector". </p> <!-- [12] -->
+    <p id="ex7"> <b> 7 </b> - Alterar o texto para negrito do elemento da primeira classe "comandos" utilizando o querySelector. </p> <!-- [13] -->
+    <p id="ex8"> <b> 8 </b> - Alterar a div: arredondar as bordas, cor do fundo rosa claro, cor do texto vermelho. </p> <!-- [14] -->
+    <p id="ex9"> <b> 9 </b> - Alterar os exercícios 1 e 2 para variáveis. </p> <!-- [15] -->
+    <p id="ex10"> <b> 10 </b> - Colocar os botões para funcionar. </p> <!-- [16] -->
+    <p id="ex11"> <b> 11 </b> - Inserir um evento para quando passar o mouse por cima: inserir uma borda e cor de fundo no "Aula 3 - Javascript DOM", e quando o mouse sair de cima: voltar ao estado original. <br>
+    </p> <!-- [17] -->
+    <p id="ex12"> <b> 12 </b> - Fazer um contador de visitas para o site.</p> <!-- [18] -->
+    </div>
+  </div>
+
+  <script>
+    //9 - utilizando let
+    let item12 = document.getElementsByTagName("p");
+    
+    //1 - alterando texto
+    //document.getElementsByTagName("p")[0].innerHTML = "Item 1";
+    item12[0].innerHTML = "Item 1";
+
+    //2 - alterando texto com a tag
+    //document.getElementsByTagName("p")[1].innerHTML = "Item 2";
+    item12[1].innerHTML = "Item 2";
+
+     //3 - inserir texto
+    document.getElementsByClassName("comandos")[0].innerHTML += "()";
+    document.getElementsByClassName("comandos")[1].innerHTML += "()";
+    document.getElementsByClassName("comandos")[2].innerHTML += "()";
+
+    //4 - alterando style
+    document.getElementById("ex1").style.color = "blue";
+    document.getElementsByClassName("comandos")[1].style.color = "green";
+
+    //5 - utilizando querySelector
+    document.querySelector("div").style.border="3px dashed red";
+
+    //6 - utilizando id
+    document.querySelector("#ex1").style.fontSize = "24px"; 
+    //document.querySelector("div p").style.fontSize = "24px";
+
+    //7 - utilizando class
+    document.querySelector(".comandos").style.fontWeight = "bold";
+
+    //8 - mudando estilo da div
+    //document.getElementsByTagName("div")[0].style.borderRadius = "24px";
+    //document.querySelector("div").style.borderRadius = "24px";
+    //document.querySelector("div").style.backgroundColor = "lightpink";
+    //document.querySelector("div").style.color = "red";
+
+    // criando variavel para melhorar o código - let
+
+    let div = document.querySelector("div").style;
+    div.borderRadius = "24px";
+    div.backgroundColor = "lightpink";
+    div.color = "red";
+
+    //9 - criando variaveis
+    //no começo do script foi feito para o item 1 e 2
+
+    //10
+    //botão 1
+    document.querySelectorAll("button")[0].addEventListener("click" , function() {
+      document.querySelectorAll("div")[0].style.display = "none";
+    });
+    //botão 2
+    document.querySelectorAll("button")[1].addEventListener("click" , function() {
+      document.querySelectorAll("div")[0].style.display = "block";
+    });
+  </script>
+  
+</body>
+</html>
