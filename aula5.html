@@ -39,6 +39,8 @@
     <p id="ex11"> <b> 11 </b> - Inserir um evento para quando passar o mouse por cima: inserir uma borda e cor de fundo no "Aula 3 - Javascript DOM", e quando o mouse sair de cima: voltar ao estado original. <br>
     </p> <!-- [17] -->
     <p id="ex12"> <b> 12 </b> - Fazer um contador de visitas para o site.</p> <!-- [18] -->
+    <div class="contador">
+      <p class="contador"> 0 </p>
     </div>
   </div>
 
@@ -109,6 +111,12 @@
         texto.style.border = "none";
         texto.style.backgroundColor = "white";
     });
+
+    //12
+    let contador = document.querySelectorAll(".contador")[1].innerHTML;
+    contador++;
+    console.log(contador);
+    document.querySelectorAll(".contador")[1].innerHTML = contador;
   </script>
   
 </body>
