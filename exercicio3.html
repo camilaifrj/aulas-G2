@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Aula 7 - Exercícios</title>
+</head>
+<body>
+  <img  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtW41-f13wcfMVqPEl9X70IAV9fvf7oYE6svE8e4xIEA&s=10" width="200">
+  <br>
+  <button id="ampliar">Ampliar</button>
+  <button id="reduzir">Reduzir</button>
+  <br>
+  <h3>Tamanho: <span id="tam">200</span></h3>
+
+  <script>
+    let foto = document.getElementsByTagName("img")[0];
+    //image.style.border = "2px dotted black";
+    //image.style.width = "300px";
+    let btAmpliar = document.getElementById("ampliar");
+    let btReduzir = document.getElementById("reduzir");
+    let tam = document.getElementById("tam");
+    btAmpliar.addEventListener("click", function(){
+      if(foto.width <= 770)      
+        foto.width = foto.width + 30;
+    tam.innerHTML = foto.width;
+    })
+    btReduzir.addEventListener("click", function(){
+      if(foto.width >= 230)
+        foto.width = foto.width - 30;
+    tam.innerHTML = foto.width;
+    })
+    let btRedefinir = document.createElement("button");
+    btRedefinir.textContent = "Redefinir";
+    document.body.appendChild(btRedefinir);
+    btRedefinir.addEventListener("click", function(){
+      foto.width = 200;
+      tam.innerHTML = foto.width;
+    })
+  </script>
+ 
+</body>
+</html>
